@@ -3,6 +3,8 @@
 using UnityEngine.InputSystem;
 #endif
 
+using Pause;
+
 namespace StarterAssets
 {
 	[RequireComponent(typeof(CharacterController))]
@@ -112,6 +114,7 @@ namespace StarterAssets
 
 		private void Update()
 		{
+			if (PauseSystem.IsGamePaused) return;
 			JumpAndGravity();
 			GroundedCheck();
 			Move();
@@ -119,13 +122,14 @@ namespace StarterAssets
 
 		private void LateUpdate()
 		{
+			if (PauseSystem.IsGamePaused) return;
 			CameraRotation();
 		}
 
 		private void GroundedCheck()
 		{
 			// set sphere position, with offset
-			Vector3 spherePosition = new Vector3(transform.position.x, transform.position.y - GroundedOffset, transform.position.z);
+			Vector3 spherePosition = new (transform.position.x, transform.position.y - GroundedOffset, transform.position.z);
 			Grounded = Physics.CheckSphere(spherePosition, GroundedRadius, GroundLayers, QueryTriggerInteraction.Ignore);
 		}
 

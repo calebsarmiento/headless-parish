@@ -8,7 +8,6 @@ public class Dialogue : ScriptableObject
 {
 	[Header("Speaker Information")]
 	public string speakerName;
-	public Sprite speakerPortrait;
 	public AudioClip speakerVoice;
 
 	[Header("Speaker Behavior")]
