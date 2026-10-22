@@ -2,7 +2,8 @@
     "name": "Unity.StarterAssets",
     "rootNamespace": "",
     "references": [
-        "GUID:75469ad4d38634e559750d17036d5f7c"
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:56a5e01a9c1865f49820a2afa783a72a"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
