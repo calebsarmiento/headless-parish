@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0955ac9fa2a6ca14b890721a25f35dc6, type: 3}
+  m_Name: DialogueExample
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  speakerName: Example NPC
+  speakerVoice: {fileID: 0}
+  voicePitch: 1
+  typingSpeed: 0.03
+  autoProgressDelay: 0.1
+  lines:
+  - line: Hello there!
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: I'm the example NPC, here to show you the dialogue system.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Now, I must ask you a question... How are you doing?
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: Fine
+      destination: 3
+    - text: I'm doing wonderful!
+      destination: 4
+    - text: Not too great, to be honest...
+      destination: 5
+  - line: Ah, good. It's good to be just fine.
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []
+  - line: Ah, wonderful! It's wonderful that you're wonderful!
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []
+  - line: Not too great, huh? At least you're being honest.
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []
