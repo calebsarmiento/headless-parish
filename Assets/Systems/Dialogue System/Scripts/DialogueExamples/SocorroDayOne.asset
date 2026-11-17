@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0955ac9fa2a6ca14b890721a25f35dc6, type: 3}
+  m_Name: SocorroDayOne
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  speakerName: Socorro
+  speakerVoice: {fileID: 0}
+  voicePitch: 1
+  typingSpeed: 0.03
+  autoProgressDelay: 0.1
+  lines:
+  - line: "...pray for us sinners, now and at the hour of our death, ame\u2026 Oh,
+      Father. Hello."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "Socorro, hello. You\u2019re not usually around at this hour. Is something
+        the matter?"
+      destination: 1
+  - line: "It\u2019s Francisca, Father. I haven\u2019t seen her since yesterday evening.
+      Her bed wasn\u2019t slept in. She wasn\u2019t at the table with her brothers
+      and sisters, and you know she never misses that."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: She told me she was coming here last night. She said it was just to help
+      with the church, but she had that look, like she was keeping something from
+      me.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: Did she say anything else..? About where she was going afterward? Or
+        who she might see?
+      destination: 3
+  - line: "No, Father. Nothing. She\u2019s been in and out of this church so much
+      these past couple of years, I never thought to ask. Flowers, candles, novenas.
+      I used to have to drag that girl to Mass, and now I can\u2019t keep her away."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Have you seen her? Oh, Father, do you know where my daughter went?
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: I saw her at evening prayers, Dona Socorro. She left before dark. I thought
+        she was... going home.
+      destination: 5
+  - line: "Before dark? Then she should\u2019ve been home by supper. Lord, where
+      is she?"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Everyone in town\u2019s locking their doors and counting their animals,
+      and my girl\u2019s out there somewhere. People will talk, Father. They always
+      do."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: Have you told anyone else? Her sisters, her brothers?
+      destination: 7
+  - line: "Only Aurora, and that was by accident. She woke me at dawn, screaming
+      that Francisca hadn\u2019t done her chores and was leaving everything to her.
+      Furious, that one. I didn\u2019t have the heart to tell her what I was afraid
+      of."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Aurora says her sister\u2019s been sneaking around lately. Disappearing
+      for hours and coming home with her head somewhere else. I told her to hush.
+      Francisca\u2019s a good girl."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "Yes. She\u2019s a grown woman, and sensible, too. I\u2019m sure there\u2019s
+        an explanation. I\u2019ll keep an eye out, I promise. Stay here for as long
+        as you need."
+      destination: 9
+  - line: Thank you, Father. She did always say you were a good man...
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []
