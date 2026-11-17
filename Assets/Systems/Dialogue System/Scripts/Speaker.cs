@@ -178,6 +178,9 @@ public class Speaker : MonoBehaviour, IInteractable
 
 	private void ChooseOption(int nextIndex)
 	{
+		// Disable cursor control after choice is made
+		starterAssetsInputs.SetCursorState(true);
+
 		currentLineIndex = nextIndex;
 		dialogueSystem.ClearChoices();
 		DisplayCurrentLine();
