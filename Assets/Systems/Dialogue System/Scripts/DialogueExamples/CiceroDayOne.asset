@@ -33,37 +33,52 @@ MonoBehaviour:
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "People are frightened. Many have come and left since the first bell. Socorro
-      has been here since sunrise and won\u2019t tell me why. Josefa\u2019s at the
-      door again, and I don\u2019t have the heart to turn her out when everyone\u2019s
+  - line: People are frightened. Many have come and left since the first bell.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Socorro has been here since sunrise and won\u2019t tell me why. Josefa\u2019s
+      at the door again, and I don\u2019t have the heart to turn her out when everyone\u2019s
       this scared."
     autoProgress: 0
     endDialogue: 0
     playerChoices:
     - text: "What\u2019s happening out there?"
-      destination: 4
-  - line: "Animals gone, fences torn down, lights in the forest. Sounds at night
-      like horses with nowhere to run. The villagers say it\u2019s a monster. I\u2019m
-      not sure that\u2019s the right word, but I won\u2019t say it from the pulpit."
+      destination: 5
+  - line: Animals gone, fences torn down, lights in the forest. Sounds at night like
+      horses with nowhere to run.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "The villagers say it\u2019s a monster. I\u2019m not sure that\u2019s the
+      right word, but I won\u2019t say it from the pulpit."
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
   - line: "And you, Bill. You came here two years ago from the seminary thinking
-      this was a quiet posting. It was. It isn\u2019t now. I\u2019m not asking what\u2019s
-      weighing on you, but whatever it is, carry it to confession or carry it elsewhere.
-      Don\u2019t carry it in here on your face, where people can see it."
+      this was a quiet posting. It was. It isn\u2019t now."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "I\u2019m not asking what\u2019s weighing on you, but whatever it is, carry
+      it to confession or carry it elsewhere. Don\u2019t carry it in here on your
+      face, where people can see it."
     autoProgress: 0
     endDialogue: 0
     playerChoices:
     - text: "I don\u2019t know what you mean."
-      destination: 6
+      destination: 9
   - line: No. Of course not.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
   - line: "I\u2019ve been reading an old diary at night. A priest named Raimundo
       who served here long before your time, passed down to him by priests from other
-      places. It helps me sleep, mostly. If you can\u2019t tonight, I\u2019ll leave
+      places."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "It helps me sleep, mostly. If you can\u2019t tonight, I\u2019ll leave
       it on my bedside table. Take it."
     autoProgress: 0
     endDialogue: 0

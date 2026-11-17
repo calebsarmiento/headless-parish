@@ -38,7 +38,12 @@ public class Speaker : MonoBehaviour, IInteractable
 
 		if (isActive)
 		{
-			NextLine();
+			// Only let the user go to the next line if the current one is already fully typed out.
+			// OR let them skip to the end, then retry the next line attempt.
+			if (dialogueSystem.GetTextMaxCharacters() == dialogue.lines[currentLineIndex].line.Length)
+				NextLine();
+			else
+				dialogueSystem.SetTextMaxCharacters(dialogue.lines[currentLineIndex].line.Length);
 		}
 		else
 		{
