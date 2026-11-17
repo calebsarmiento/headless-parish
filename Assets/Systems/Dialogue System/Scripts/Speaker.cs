@@ -50,9 +50,6 @@ public class Speaker : MonoBehaviour, IInteractable
 	{
 		isActive = true;
 
-		// Free the mouse
-		starterAssetsInputs.SetCursorState(false);
-
 		currentLineIndex = 0;
 
 		dialogueSystem.SetInfo(dialogue.speakerName);
@@ -166,6 +163,9 @@ public class Speaker : MonoBehaviour, IInteractable
 
 	private void DisplayChoices(Choice choice)
 	{
+		// Enable cursor control for choice selection
+		starterAssetsInputs.SetCursorState(false);
+
 		int nextIndex = choice.destination;
 		string choiceText = choice.text;
 		dialogueSystem.CreateChoiceButton(choiceText, () => ChooseOption(nextIndex));

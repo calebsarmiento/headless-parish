@@ -331,11 +331,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 732147675}
+  m_Father: {fileID: 842568250}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 129.00002}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: -64}
   m_SizeDelta: {x: 512, y: 128}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &424213234
@@ -355,8 +355,8 @@ MonoBehaviour:
     m_Right: 4
     m_Top: 4
     m_Bottom: 4
-  m_ChildAlignment: 7
-  m_Spacing: 0
+  m_ChildAlignment: 1
+  m_Spacing: 4
   m_ChildForceExpandWidth: 1
   m_ChildForceExpandHeight: 0
   m_ChildControlWidth: 0
@@ -492,7 +492,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Speaker
   starterAssetsInputs: {fileID: 736113037}
-  dialogue: {fileID: 11400000, guid: 15315b563c977df488713bc3d67d776a, type: 2}
+  dialogue: {fileID: 11400000, guid: 0278329626d5eb047bc257e00395a283, type: 2}
   breathDelay: 0.15
   punctuationDelay: 0.25
 --- !u!1 &604519519
@@ -527,10 +527,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 732147675}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 52}
-  m_SizeDelta: {x: 490, y: 85}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: -80}
+  m_SizeDelta: {x: 600, y: 85}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &604519521
 MonoBehaviour:
@@ -555,8 +555,8 @@ MonoBehaviour:
   m_text: Dialogue text box where dialogue will show up during dialogue interactions.
     This is an example for how much text there can be.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 72c1f9cfc26110844ba588dbc4a62eec, type: 2}
-  m_sharedMaterial: {fileID: -7761951689781843162, guid: 72c1f9cfc26110844ba588dbc4a62eec, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2b1281026be9d3748bf51c0746373ec8, type: 2}
+  m_sharedMaterial: {fileID: -2314066439981852944, guid: 2b1281026be9d3748bf51c0746373ec8, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -593,7 +593,7 @@ MonoBehaviour:
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
-  m_lineSpacing: 5
+  m_lineSpacing: 12
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
@@ -663,15 +663,14 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 424213233}
-  - {fileID: 604519520}
   - {fileID: 813028113}
+  - {fileID: 604519520}
   m_Father: {fileID: 842568250}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 75}
-  m_SizeDelta: {x: 512, y: 128}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: 64}
+  m_SizeDelta: {x: 0, y: 160}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &732147676
 MonoBehaviour:
@@ -687,14 +686,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: a917c6a7c90fcaf42862ee9f80ca18f7, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -885,7 +884,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 256, y: -16.5}
+  m_AnchoredPosition: {x: 270, y: -16.5}
   m_SizeDelta: {x: 500, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &813028114
@@ -910,8 +909,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Name Here
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 72c1f9cfc26110844ba588dbc4a62eec, type: 2}
-  m_sharedMaterial: {fileID: -7761951689781843162, guid: 72c1f9cfc26110844ba588dbc4a62eec, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2b1281026be9d3748bf51c0746373ec8, type: 2}
+  m_sharedMaterial: {fileID: -2314066439981852944, guid: 2b1281026be9d3748bf51c0746373ec8, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1083,6 +1082,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1669752539}
+  - {fileID: 424213233}
   - {fileID: 732147675}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
