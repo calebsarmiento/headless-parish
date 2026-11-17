@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0955ac9fa2a6ca14b890721a25f35dc6, type: 3}
+  m_Name: JosefaDayOne
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  speakerName: Josefa
+  speakerVoice: {fileID: 0}
+  voicePitch: 1
+  typingSpeed: 0.03
+  autoProgressDelay: 0.1
+  lines:
+  - line: "Well good morning, Father. Or rather bad morning, it seems. You look tired.
+      Ain\u2019t been sleeping well? Seen a spirit?"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "Josefa. No, I just didn\u2019t sleep well. Do I want to know why you\u2019re
+        standing in the door?"
+      destination: 1
+  - line: "I\u2019ll have you know I\u2019m a child of the Lord too, Father!"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: ...
+      destination: 2
+  - line: "Oh don\u2019t give me that look! "
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: " Alright, alright. You see, people come to the church for the Lord, Father,
+      and they come to me for everything else. With the whole village on edge, they\u2019ve
+      been coming more than ever! Herbs, mixtures, healing services, spiritual wards."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "I\u2019m also just keeping an eye out."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: On what?
+      destination: 5
+  - line: On who walks in, and who keeps their eyes down.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "There\u2019s something rotten in the air, Father. Hoofbeats and lights
+      out by the trees. Wails and screams. A girl nobody can find..."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Funny how all of it started the same week.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "...A girl. You\u2019ve heard about Francisca?"
+      destination: 8
+  - line: "I hear everything. That\u2019s what I do, Father. You said you\u2019ve
+      been having nightmares, right? I\u2019ve got something for that."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "I never said\u2026 I\u2019m not interested in your magic, Josefa."
+      destination: 9
+  - line: "Not magic, Father. Think of it as grass from your own backyard. Capim-santo,
+      espada-de-s\xE3o-jorge, and arruda. Put them inside your pillow and you\u2019ll
+      be asleep in no time."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Whatever you\u2019ve been dreaming, it won\u2019t leave on its own."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "I\u2019ll\u2026 keep it in mind. God be with you."
+      destination: 11
+  - line: And with you, Father. And with you...
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []
