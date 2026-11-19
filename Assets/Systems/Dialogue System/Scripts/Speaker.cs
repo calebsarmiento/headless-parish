@@ -30,6 +30,11 @@ public class Speaker : MonoBehaviour, IInteractable
 		return !isActive;
 	}
 
+	public Dialogue GetDialogue()
+	{
+		return dialogue;
+	}
+
 	public void Interact()
 	{
 		// If no dialogue data or the game is paused while the dialogue isn't active.
