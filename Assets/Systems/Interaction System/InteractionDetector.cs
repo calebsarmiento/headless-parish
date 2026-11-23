@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 
 public class InteractionDetector : MonoBehaviour
 {
@@ -24,6 +25,11 @@ public class InteractionDetector : MonoBehaviour
 	{
 		// Default interaction icon is in the first indice.
 		interactionIcon.GetComponent<Image>().sprite = interactionIcons[0];
+
+		if (Input.GetMouseButtonDown(0))
+		{
+			interactableInRange?.Interact();
+		}
 	}
 
 	private void FixedUpdate()
@@ -62,8 +68,6 @@ public class InteractionDetector : MonoBehaviour
 			{
 				interactionIcon.GetComponent<Image>().sprite = interactionIcons[1];
 			}
-
-			interactionIcon.SetActive(true);
 		}
 		else
 		{
