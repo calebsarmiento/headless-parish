@@ -36,9 +36,13 @@ MonoBehaviour:
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: " Alright, alright. You see, people come to the church for the Lord, Father,
-      and they come to me for everything else. With the whole village on edge, they\u2019ve
-      been coming more than ever! Herbs, mixtures, healing services, spiritual wards."
+  - line: Alright, alright. You see, people come to the church for the Lord, Father,
+      and they come to me for everything else.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "With the whole village on edge, they\u2019ve been coming more than ever!
+      Herbs, mixtures, healing services, spiritual wards."
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
@@ -47,7 +51,7 @@ MonoBehaviour:
     endDialogue: 0
     playerChoices:
     - text: On what?
-      destination: 5
+      destination: 6
   - line: On who walks in, and who keeps their eyes down.
     autoProgress: 0
     endDialogue: 0
@@ -62,14 +66,14 @@ MonoBehaviour:
     endDialogue: 0
     playerChoices:
     - text: "...A girl. You\u2019ve heard about Francisca?"
-      destination: 8
+      destination: 9
   - line: "I hear everything. That\u2019s what I do, Father. You said you\u2019ve
       been having nightmares, right? I\u2019ve got something for that."
     autoProgress: 0
     endDialogue: 0
     playerChoices:
     - text: "I never said\u2026 I\u2019m not interested in your magic, Josefa."
-      destination: 9
+      destination: 10
   - line: "Not magic, Father. Think of it as grass from your own backyard. Capim-santo,
       espada-de-s\xE3o-jorge, and arruda. Put them inside your pillow and you\u2019ll
       be asleep in no time."
@@ -81,7 +85,7 @@ MonoBehaviour:
     endDialogue: 0
     playerChoices:
     - text: "I\u2019ll\u2026 keep it in mind. God be with you."
-      destination: 11
+      destination: 12
   - line: And with you, Father. And with you...
     autoProgress: 0
     endDialogue: 1

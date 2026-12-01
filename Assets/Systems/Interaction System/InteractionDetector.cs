@@ -1,10 +1,17 @@
 using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.EventSystems;
 
 public class InteractionDetector : MonoBehaviour
 {
 	private IInteractable interactableInRange = null;
+	private GameObject interactableGameObject = null;
 	[SerializeField] private Transform cameraRoot;
+
+	[SerializeField] private Sprite[] interactionIcons;
 	[SerializeField] private GameObject interactionIcon;
+
+
 	[SerializeField] private float maxInteractionDistance = 2.5f;
 
 	private LayerMask layerMask;
@@ -16,7 +23,13 @@ public class InteractionDetector : MonoBehaviour
 	
 	private void Start()
 	{
-		interactionIcon.SetActive(false);
+		// Default interaction icon is in the first indice.
+		interactionIcon.GetComponent<Image>().sprite = interactionIcons[0];
+
+		if (Input.GetMouseButtonDown(0))
+		{
+			interactableInRange?.Interact();
+		}
 	}
 
 	private void FixedUpdate()
@@ -42,13 +55,25 @@ public class InteractionDetector : MonoBehaviour
 			Debug.DrawRay(cameraRoot.position, cameraRoot.TransformDirection(Vector3.forward) * hit.distance, Color.blue);
 			// Handle case where we found the interactable we're currently interacting with. Only check if it CanInteract AFTER we hit it with our raycast.
 			if (interactable.CanInteract()) interactableInRange = interactable;
-			interactionIcon.SetActive(true);
+
+
+			// Hard coded to set interaction image to thought bubble or speech bubble depending on if the speaker has no name or a name, respectively.
+			interactableGameObject = hit.transform.gameObject;
+			string speakerName = interactableGameObject.GetComponent<Speaker>().GetDialogue().speakerName;
+			if (speakerName == null || speakerName == string.Empty)
+			{
+				interactionIcon.GetComponent<Image>().sprite = interactionIcons[2];
+			}
+			else
+			{
+				interactionIcon.GetComponent<Image>().sprite = interactionIcons[1];
+			}
 		}
 		else
 		{
 			Debug.DrawRay(cameraRoot.position, cameraRoot.TransformDirection(Vector3.forward) * maxInteractionDistance, Color.orange);
 			interactableInRange = null;
-			interactionIcon.SetActive(false);
+			interactionIcon.GetComponent<Image>().sprite = interactionIcons[0];
 		}
 	}
 }

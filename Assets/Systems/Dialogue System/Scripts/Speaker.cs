@@ -30,6 +30,11 @@ public class Speaker : MonoBehaviour, IInteractable
 		return !isActive;
 	}
 
+	public Dialogue GetDialogue()
+	{
+		return dialogue;
+	}
+
 	public void Interact()
 	{
 		// If no dialogue data or the game is paused while the dialogue isn't active.
@@ -38,7 +43,12 @@ public class Speaker : MonoBehaviour, IInteractable
 
 		if (isActive)
 		{
-			NextLine();
+			// Only let the user go to the next line if the current one is already fully typed out.
+			// OR let them skip to the end, then retry the next line attempt.
+			if (dialogueSystem.GetTextMaxCharacters() == dialogue.lines[currentLineIndex].line.Length)
+				NextLine();
+			else
+				dialogueSystem.SetTextMaxCharacters(dialogue.lines[currentLineIndex].line.Length);
 		}
 		else
 		{
@@ -173,6 +183,9 @@ public class Speaker : MonoBehaviour, IInteractable
 
 	private void ChooseOption(int nextIndex)
 	{
+		// Disable cursor control after choice is made
+		starterAssetsInputs.SetCursorState(true);
+
 		currentLineIndex = nextIndex;
 		dialogueSystem.ClearChoices();
 		DisplayCurrentLine();
