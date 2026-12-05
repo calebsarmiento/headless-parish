@@ -41,9 +41,13 @@ MonoBehaviour:
     - text: Did she say anything else..? About where she was going afterward? Or
         who she might see?
       destination: 3
-  - line: "No, Father. Nothing. She\u2019s been in and out of this church so much
-      these past couple of years, I never thought to ask. Flowers, candles, novenas.
-      I used to have to drag that girl to Mass, and now I can\u2019t keep her away."
+  - line: No, Father. Nothing.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "She\u2019s been in and out of this church so much these past couple of
+      years, I never thought to ask. Flowers, candles, novenas. I used to have to
+      drag that girl to Mass, and now I can\u2019t keep her away."
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
@@ -53,7 +57,7 @@ MonoBehaviour:
     playerChoices:
     - text: I saw her at evening prayers, Dona Socorro. She left before dark. I thought
         she was... going home.
-      destination: 5
+      destination: 6
   - line: "Before dark? Then she should\u2019ve been home by supper. Lord, where
       is she?"
     autoProgress: 0
@@ -66,11 +70,14 @@ MonoBehaviour:
     endDialogue: 0
     playerChoices:
     - text: Have you told anyone else? Her sisters, her brothers?
-      destination: 7
-  - line: "Only Aurora, and that was by accident. She woke me at dawn, screaming
-      that Francisca hadn\u2019t done her chores and was leaving everything to her.
-      Furious, that one. I didn\u2019t have the heart to tell her what I was afraid
-      of."
+      destination: 8
+  - line: Only Aurora, and that was by accident.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "She woke me at dawn, screaming that Francisca hadn\u2019t done her chores
+      and was leaving everything to her. Furious, that one. I didn\u2019t have the
+      heart to tell her what I was afraid of."
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
@@ -83,7 +90,7 @@ MonoBehaviour:
     - text: "Yes. She\u2019s a grown woman, and sensible, too. I\u2019m sure there\u2019s
         an explanation. I\u2019ll keep an eye out, I promise. Stay here for as long
         as you need."
-      destination: 9
+      destination: 11
   - line: Thank you, Father. She did always say you were a good man...
     autoProgress: 0
     endDialogue: 1

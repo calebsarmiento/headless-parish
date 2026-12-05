@@ -77,7 +77,7 @@ public class DialogueSystem : MonoBehaviour
 		GameObject choiceButton = Instantiate(choiceButtonPrefab, choicePanel);
 		choiceButton.GetComponentInChildren<TMP_Text>().text = choiceText;
 		choiceButton.GetComponent<Button>().onClick.AddListener(onClick);
-		EventSystem.current.SetSelectedGameObject(choiceButton);
+		//EventSystem.current.SetSelectedGameObject(choiceButton);
 		return choiceButton;
 	}
 }
