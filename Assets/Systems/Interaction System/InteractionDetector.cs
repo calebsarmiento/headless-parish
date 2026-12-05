@@ -25,11 +25,6 @@ public class InteractionDetector : MonoBehaviour
 	{
 		// Default interaction icon is in the first indice.
 		interactionIcon.GetComponent<Image>().sprite = interactionIcons[0];
-
-		if (Input.GetMouseButtonDown(0))
-		{
-			interactableInRange?.Interact();
-		}
 	}
 
 	private void FixedUpdate()
@@ -52,7 +47,7 @@ public class InteractionDetector : MonoBehaviour
 			&& hit.distance < maxInteractionDistance
 		)
 		{
-			Debug.DrawRay(cameraRoot.position, cameraRoot.TransformDirection(Vector3.forward) * hit.distance, Color.blue);
+			// Debug.DrawRay(cameraRoot.position, cameraRoot.TransformDirection(Vector3.forward) * hit.distance, Color.blue);
 			// Handle case where we found the interactable we're currently interacting with. Only check if it CanInteract AFTER we hit it with our raycast.
 			if (interactable.CanInteract()) interactableInRange = interactable;
 
@@ -71,7 +66,7 @@ public class InteractionDetector : MonoBehaviour
 		}
 		else
 		{
-			Debug.DrawRay(cameraRoot.position, cameraRoot.TransformDirection(Vector3.forward) * maxInteractionDistance, Color.orange);
+			// Debug.DrawRay(cameraRoot.position, cameraRoot.TransformDirection(Vector3.forward) * maxInteractionDistance, Color.orange);
 			interactableInRange = null;
 			interactionIcon.GetComponent<Image>().sprite = interactionIcons[0];
 		}
