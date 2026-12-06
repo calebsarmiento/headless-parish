@@ -2,12 +2,14 @@ using Pause;
 using StarterAssets;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Speaker : MonoBehaviour, IInteractable
 {
 	private DialogueSystem dialogueSystem;
 
 	[SerializeField] private StarterAssetsInputs starterAssetsInputs;
+	[SerializeField] private InputActionAsset playerInputActions;
 
 	[SerializeField] private Dialogue dialogue;
 
@@ -38,17 +40,20 @@ public class Speaker : MonoBehaviour, IInteractable
 	public void Interact()
 	{
 		// If no dialogue data or the game is paused while the dialogue isn't active.
-		if (dialogue == null || (PauseSystem.IsGamePaused && !isActive))
-			return;
+		if (dialogue == null || (PauseSystem.IsGamePaused && !isActive)) return;
 
 		if (isActive)
 		{
 			// Only let the user go to the next line if the current one is already fully typed out.
 			// OR let them skip to the end, then retry the next line attempt.
 			if (dialogueSystem.GetTextMaxCharacters() == dialogue.lines[currentLineIndex].line.Length)
+			{
 				NextLine();
+			}
 			else
+			{
 				dialogueSystem.SetTextMaxCharacters(dialogue.lines[currentLineIndex].line.Length);
+			}
 		}
 		else
 		{
@@ -100,9 +105,13 @@ public class Speaker : MonoBehaviour, IInteractable
 
 			float typingSpeed = dialogue.typingSpeed;
 			if (isBreath)
+			{
 				typingSpeed = breathDelay;
+			}
 			else if (isPunctuation)
+			{
 				typingSpeed = punctuationDelay;
+			}
 
 			yield return new WaitForSeconds(typingSpeed);
 		}
@@ -152,9 +161,13 @@ public class Speaker : MonoBehaviour, IInteractable
 
 		// If more lines exist, type the next one
 		if (++currentLineIndex < dialogue.lines.Length)
+		{
 			DisplayCurrentLine();
+		}
 		else
+		{
 			EndDialogue();
+		}
 	}
 
 	// TODO: Figure out why this is public
@@ -179,6 +192,9 @@ public class Speaker : MonoBehaviour, IInteractable
 		int nextIndex = choice.destination;
 		string choiceText = choice.text;
 		dialogueSystem.CreateChoiceButton(choiceText, () => ChooseOption(nextIndex));
+
+		// Disable player input action map to avoid blocking the OnClick() that the Button listens for
+		playerInputActions.FindActionMap("player").Disable();
 	}
 
 	private void ChooseOption(int nextIndex)
@@ -189,5 +205,8 @@ public class Speaker : MonoBehaviour, IInteractable
 		currentLineIndex = nextIndex;
 		dialogueSystem.ClearChoices();
 		DisplayCurrentLine();
+
+		// Enable player action map if it was disabled by any choice buttons
+		playerInputActions.FindActionMap("player").Enable(); // PHEW!
 	}
 }

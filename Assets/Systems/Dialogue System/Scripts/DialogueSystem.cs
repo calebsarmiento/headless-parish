@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 public class DialogueSystem : MonoBehaviour
 {
@@ -77,7 +77,10 @@ public class DialogueSystem : MonoBehaviour
 		GameObject choiceButton = Instantiate(choiceButtonPrefab, choicePanel);
 		choiceButton.GetComponentInChildren<TMP_Text>().text = choiceText;
 		choiceButton.GetComponent<Button>().onClick.AddListener(onClick);
-		//EventSystem.current.SetSelectedGameObject(choiceButton);
+
+		// Replace null with a specified first focused object if doing stuff with controller input only
+		EventSystem.current.SetSelectedGameObject(null);
+
 		return choiceButton;
 	}
 }
