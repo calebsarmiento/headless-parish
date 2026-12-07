@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.EventSystems;
 
 public class InteractionDetector : MonoBehaviour
 {
@@ -20,7 +19,7 @@ public class InteractionDetector : MonoBehaviour
 	{
 		layerMask = LayerMask.GetMask("Player");
 	}
-	
+
 	private void Start()
 	{
 		// Default interaction icon is in the first indice.
@@ -32,7 +31,13 @@ public class InteractionDetector : MonoBehaviour
 		FindInteractable();
 	}
 
+	// Handle interacting by pressing the 'E' key and left mouse button (hopefully)
 	public void OnInteract()
+	{
+		Interact();
+	}
+
+	public void Interact()
 	{
 		interactableInRange?.Interact();
 	}
