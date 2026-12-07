@@ -13,6 +13,7 @@ public class DialogueSystem : MonoBehaviour
 	[SerializeField] private TMP_Text dialogueText, nameText;
 	[SerializeField] private Transform choicePanel;
 	[SerializeField] private GameObject choiceButtonPrefab;
+	[SerializeField] private string caret;
 
 	// What characters will make the speaker pause for a split second.
 	// Punctuation causes a longer delay.
@@ -32,6 +33,12 @@ public class DialogueSystem : MonoBehaviour
 		}
 	}
 
+	private void Start()
+	{
+		choicePanel.gameObject.SetActive(false);
+	}
+
+	public string GetCaret() { return caret; }
 	public string GetBreathChars() { return breathChars; }
 	public string GetPunctuationChars() { return punctuationChars; }
 
@@ -69,6 +76,8 @@ public class DialogueSystem : MonoBehaviour
 	{
 		foreach (Transform child in choicePanel)
 			Destroy(child.gameObject);
+
+		choicePanel.gameObject.SetActive(false);
 	}
 
 	// Choice Button Constructor
@@ -80,6 +89,9 @@ public class DialogueSystem : MonoBehaviour
 
 		// Replace null with a specified first focused object if doing stuff with controller input only
 		EventSystem.current.SetSelectedGameObject(null);
+
+		// The choice panel must show. This is called multiple times when there are multiple choices but that's just how it's gonna be..
+		choicePanel.gameObject.SetActive(true);
 
 		return choiceButton;
 	}

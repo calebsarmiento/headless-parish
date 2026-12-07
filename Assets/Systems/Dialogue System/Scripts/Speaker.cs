@@ -19,6 +19,8 @@ public class Speaker : MonoBehaviour, IInteractable
 	[SerializeField] private float breathDelay = 0.15f;
 	[SerializeField] private float punctuationDelay = 0.25f;
 
+	public bool interacted = false;
+
 	// The speaker makes a voice sound per every x amount of characters typed.
 	private float voiceFrequency = 2.0f;
 
@@ -182,6 +184,8 @@ public class Speaker : MonoBehaviour, IInteractable
 		// Lock the mouse for FPS control
 		// The starterAssetsInputs automatically makes the cursor locked whenever the app is in focus
 		starterAssetsInputs.SetCursorState(true);
+
+		interacted = true;
 	}
 
 	private void DisplayChoices(Choice choice)
