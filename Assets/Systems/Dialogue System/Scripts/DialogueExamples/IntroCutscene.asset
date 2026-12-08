@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0955ac9fa2a6ca14b890721a25f35dc6, type: 3}
+  m_Name: IntroCutscene
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  speakerName: 
+  speakerVoice: {fileID: 0}
+  voicePitch: 1
+  typingSpeed: 0.05
+  autoProgressDelay: 0.1
+  lines:
+  - line: "You are walking down a path in the woods. Next to you is a young woman.
+      The two of you are holding hands and talking, but you can\u2019t make out what
+      she\u2019s saying."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: You walk until you arrive at the edge of a lake. You think of stopping,
+      but the thought quickly passes, and you keep on walking. You keep going until
+      you become fully submerged.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: 'Just as your body adjusts to the cold, you start hearing noises.
+
+
+      Galloping.
+
+
+      Wailing.
+
+
+      You
+      look next to you, and the woman is no longer there.'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: 'You turn to face the surface, and on the edge of the water where you once
+      stood, you see it:
+
+
+      A mule with flames coming out of its neck.'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: It's staring directly at you.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
