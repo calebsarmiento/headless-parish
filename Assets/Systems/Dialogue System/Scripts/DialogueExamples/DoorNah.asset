@@ -10,15 +10,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0955ac9fa2a6ca14b890721a25f35dc6, type: 3}
-  m_Name: JosefaExample
+  m_Name: DoorNah
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
-  speakerName: Josefa
+  speakerName: 
   speakerVoice: {fileID: 0}
   voicePitch: 1
   typingSpeed: 0.03
   autoProgressDelay: 0.1
   lines:
-  - line: Weird things been happening around town, Father.
+  - line: Not this way.
     autoProgress: 0
     endDialogue: 1
     playerChoices: []

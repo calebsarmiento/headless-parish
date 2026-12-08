@@ -18,7 +18,7 @@ MonoBehaviour:
   typingSpeed: 0.03
   autoProgressDelay: 0.1
   lines:
-  - line: Saturn Devouring His Son... an odd choice for a church decoration.
+  - line: Saturn Devouring His Son... an odd choice for church decor.
     autoProgress: 0
-    endDialogue: 0
+    endDialogue: 1
     playerChoices: []

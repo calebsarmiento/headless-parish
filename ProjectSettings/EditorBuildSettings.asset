@@ -12,9 +12,15 @@ EditorBuildSettings:
     path: Assets/Scenes/IntroCutscene.unity
     guid: 1658c29ea27f0bd4b81eeb2cdc156f19
   - enabled: 1
-    path: Assets/Scenes/Workshop2Demo.unity
-    guid: cfef373e9b6f79d4187c52c099cfb3a2
+    path: Assets/Scenes/DayOne.unity
+    guid: 0c3611aa78d869f4495d1d9066efaff7
+  - enabled: 1
+    path: Assets/Scenes/NightOne.unity
+    guid: dd318292ddbc81e4ab377b826477580f
+  - enabled: 1
+    path: Assets/Scenes/NightOne_Exterior.unity
+    guid: 49645f4f3ddc66c46a17ab825af2aa12
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 9e7be553448fa2546aea5752021cbcf7, type: 2}
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   m_UseUCBPForAssetBundles: 0

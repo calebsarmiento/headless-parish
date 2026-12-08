@@ -3,7 +3,12 @@ guid: a26ce1ea1962ab843ae448847d963f23
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rug2_material
+    second: {fileID: 2100000, guid: ecf0a71470c2b79498a9e4775aec1020, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

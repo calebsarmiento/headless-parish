@@ -28,7 +28,7 @@ MonoBehaviour:
     playerChoices:
     - text: Dona Socorro, hello. Any news about Francisca?
       destination: 2
-  - line: '[You look into her eyes, red and tired.]'
+  - line: '[Her eyes are red and tired.]'
     autoProgress: 0
     endDialogue: 0
     playerChoices: []

@@ -18,13 +18,13 @@ public class DialogueTracker : MonoBehaviour
 
 		foreach (Speaker speaker in speakerTrackingList)
 		{
-			if (speaker.interacted)
+			if (!speaker.interacted)
 			{
-				interacted = true;
+				return;
 			}
 			else
 			{
-				interacted = false;
+				interacted = true;
 			}
 		}
 

@@ -44,9 +44,9 @@
                 },
                 {
                     "name": "Sprint",
-                    "type": "Button",
+                    "type": "PassThrough",
                     "id": "980e881e-182c-404c-8cbf-3d09fdb48fef",
-                    "expectedControlType": "",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -224,9 +224,9 @@
                 },
                 {
                     "name": "Click",
-                    "type": "Button",
+                    "type": "PassThrough",
                     "id": "39f1fb69-9ed8-48f0-9ffd-55ec9bbeddd7",
-                    "expectedControlType": "",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -236,6 +236,15 @@
                     "type": "Button",
                     "id": "f70ba23a-3f8c-4aa3-8933-a772b9e2ed61",
                     "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Night",
+                    "type": "PassThrough",
+                    "id": "f9a5635e-dfaa-43fc-b343-715c0f8952ae",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -272,6 +281,17 @@
                     "processors": "",
                     "groups": ";KeyboardMouse",
                     "action": "Quit",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "65c2c164-5d8d-47b9-9e2c-69b2c4378dd2",
+                    "path": "<Keyboard>/n",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";KeyboardMouse",
+                    "action": "Night",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

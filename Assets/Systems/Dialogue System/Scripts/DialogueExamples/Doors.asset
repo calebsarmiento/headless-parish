@@ -20,5 +20,5 @@ MonoBehaviour:
   lines:
   - line: No need to leave the church at the moment.
     autoProgress: 0
-    endDialogue: 0
+    endDialogue: 1
     playerChoices: []
