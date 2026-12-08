@@ -18,75 +18,112 @@ MonoBehaviour:
   typingSpeed: 0.03
   autoProgressDelay: 0.1
   lines:
-  - line: "Well good morning, Father. Or rather bad morning, it seems. You look tired.
-      Ain\u2019t been sleeping well? Seen a spirit?"
+  - line: Well good morning, Father. Or rather bad morning, it seems. You look tired.
+      Ain't been sleeping well? Seen a spirit?
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "Josefa. No, I just didn\u2019t sleep well. Do I want to know why you\u2019re
-        standing in the door?"
+    - text: Good morning, Josefa. I'm fine, thank you. It's unusual to see you inside
+        the church. I thought you kept to your house and the market. Is someone here
+        unwell?
       destination: 1
-  - line: "I\u2019ll have you know I\u2019m a child of the Lord too, Father!"
+  - line: Unwell? Oh, Father. That's one way to put it.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: A healer goes where the hurting people go. These days, that's here.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Mothers who haven't slept in days. Men who sit up all night guarding their
+      animals. Children waking up crying, not able to tell why.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: There's something rotten in the air, Father.
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: ...
-      destination: 2
-  - line: "Oh don\u2019t give me that look! "
+    - text: "Yes, people are\u2026 frightened."
+      destination: 5
+  - line: Hoofbeats and lights out by the trees. Wails and screams. Nobody's seen
+      what's doing it, but everybody's heard it.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: Alright, alright. You see, people come to the church for the Lord, Father,
-      and they come to me for everything else.
-    autoProgress: 0
-    endDialogue: 0
-    playerChoices: []
-  - line: "With the whole village on edge, they\u2019ve been coming more than ever!
-      Herbs, mixtures, healing services, spiritual wards."
-    autoProgress: 0
-    endDialogue: 0
-    playerChoices: []
-  - line: "I\u2019m also just keeping an eye out."
+  - line: And a woman nobody can find. Funny how all of it started the same week.
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: On what?
-      destination: 6
-  - line: On who walks in, and who keeps their eyes down.
-    autoProgress: 0
-    endDialogue: 0
-    playerChoices: []
-  - line: "There\u2019s something rotten in the air, Father. Hoofbeats and lights
-      out by the trees. Wails and screams. A girl nobody can find..."
-    autoProgress: 0
-    endDialogue: 0
-    playerChoices: []
-  - line: Funny how all of it started the same week.
+    - text: You mean Francisca...
+      destination: 7
+  - line: I didn't say a name, Father. Hmm.
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "...A girl. You\u2019ve heard about Francisca?"
-      destination: 9
-  - line: "I hear everything. That\u2019s what I do, Father. You said you\u2019ve
-      been having nightmares, right? I\u2019ve got something for that."
+    - text: There's only one woman missing in this village, Josefa. It isn't hard
+        to guess.
+      destination: 8
+  - line: ' No. I suppose it isn''t.'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: 'You look at me like I''m the one who knows things. I only listen. People
+      tell a benzedeira what they won''t tell a priest. [She tilts her head, studying
+      you.]'
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "I never said\u2026 I\u2019m not interested in your magic, Josefa."
+    - text: "And has anyone told you anything? About what\u2019s been happening?"
       destination: 10
-  - line: "Not magic, Father. Think of it as grass from your own backyard. Capim-santo,
-      espada-de-s\xE3o-jorge, and arruda. Put them inside your pillow and you\u2019ll
-      be asleep in no time."
+  - line: "Nothing that you don\u2019t already know yourself, Father."
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "Whatever you\u2019ve been dreaming, it won\u2019t leave on its own."
+  - line: "[Her eyes narrow.] Perhaps even less\u2026"
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "I\u2019ll\u2026 keep it in mind. God be with you."
+    - text: "What\u2019s that supposed to mean?"
       destination: 12
-  - line: And with you, Father. And with you...
+  - line: Oh, nothing, nothing.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: '[She pretends to brush something off her skirt, looking away.]'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Anyways. You've got the face of a man who's been having trouble sleeping.
+      Having nightmares?
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "I never said anything about\u2013"
+      destination: 15
+  - line: You didn't have to. I've got something for that.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "Josefa, I appreciate it, but I don't think that's for me. The church
+        doesn't\u2026"
+      destination: 16
+  - line: "It\u2019s not dark magic, Father! The Lord created herbs, too."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Capim-santo, espada-de-s\xE3o-jorge, and arruda. All available in your
+      own backyard. Put them inside your pillow and you'll be asleep in no time."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Whatever you've been dreaming, it won't leave on its own.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "I'll\u2026 keep it in mind. God be with you."
+      destination: 19
+  - line: "And with you, Father. And with you\u2026"
     autoProgress: 0
     endDialogue: 1
     playerChoices: []

@@ -22,14 +22,14 @@ MonoBehaviour:
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "The bell rang an hour ago. I\u2019ve been running this place alone since."
+  - line: '[He frowns at you.] The midday bell rang an hour ago. I''ve been running
+      this place alone.'
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "I\u2019m sorry, Cicero. I had trouble sleeping."
+    - text: I'm sorry, Cicero. I had trouble sleeping.
       destination: 2
-  - line: "I noticed. You\u2019re not usually the man who needs to be shaken awake,
-      Bill."
+  - line: I noticed. You're not usually the man who needs to be shaken awake, Bill.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
@@ -37,42 +37,50 @@ MonoBehaviour:
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "Socorro has been here since sunrise and won\u2019t tell me why. Josefa\u2019s
-      at the door again, and I don\u2019t have the heart to turn her out when everyone\u2019s
-      this scared."
+  - line: Socorro has been here since we opened our doors. Josefa's at the corner,
+      and I don't have the heart to turn her out when everyone's this scared.
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "What\u2019s happening out there?"
+    - text: Any news of what's happening out there?
       destination: 5
-  - line: Animals gone, fences torn down, lights in the forest. Sounds at night like
-      horses with nowhere to run.
+  - line: No, just more animals gone, fences torn down, lights in the forest. Sounds
+      at night like horses gone wild. Nobody has actually seen it. We only see what
+      it leaves behind.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "The villagers say it\u2019s a monster. I\u2019m not sure that\u2019s the
-      right word, but I won\u2019t say it from the pulpit."
+  - line: '[His expression changes to something sad.]'
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "And you, Bill. You came here two years ago from the seminary thinking
-      this was a quiet posting. It was. It isn\u2019t now."
+  - line: The villagers say it's a monster. I'm not sure that's the right word, but
+      I won't say it from the pulpit.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "I\u2019m not asking what\u2019s weighing on you, but whatever it is, carry
-      it to confession or carry it elsewhere. Don\u2019t carry it in here on your
-      face, where people can see it."
+  - line: And you, Bill. You came here two years ago from the seminary thinking this
+      was a quiet posting. It was. It isn't now.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: ' I''m not asking what''s weighing on you, but whatever it is, carry it
+      to confession or carry it elsewhere. Don''t carry it in here on your face,
+      where people can see it.'
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "I don\u2019t know what you mean."
-      destination: 9
-  - line: No. Of course not.
+    - text: I... I don't know what you mean, Cicero.
+      destination: 10
+  - line: '[He sighs.]'
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "I\u2019ve been reading an old diary at night. A priest named Raimundo
+  - line: "No\u2026 Of course not."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Well. I\u2019ve been reading an old diary at night. A priest named Raimundo
       who served here long before your time, passed down to him by priests from other
       places."
     autoProgress: 0
@@ -84,7 +92,11 @@ MonoBehaviour:
     endDialogue: 0
     playerChoices: []
   - line: Now. The doors stay open until sundown, and someone has to be here for
-      whoever comes. Stay close, Bill. They need a priest, not a ghost.
+      whoever comes.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Stay close, Bill. They need a priest, not a ghost.
     autoProgress: 0
     endDialogue: 1
     playerChoices: []
