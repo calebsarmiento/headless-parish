@@ -12,9 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0955ac9fa2a6ca14b890721a25f35dc6, type: 3}
   m_Name: YoungGirl
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
-  speakerName: 
+  speakerName: Young Churchgoer
   speakerVoice: {fileID: 0}
   voicePitch: 1
   typingSpeed: 0.03
   autoProgressDelay: 0.1
-  lines: []
+  lines:
+  - line: "Mom told me not to say it, but I heard it last night. It sounds like Seu
+      Jo\xE3o's donkey, only wrong."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []

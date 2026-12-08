@@ -12,9 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0955ac9fa2a6ca14b890721a25f35dc6, type: 3}
   m_Name: OldWoman
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
-  speakerName: 
+  speakerName: Elderly Parishioner
   speakerVoice: {fileID: 0}
   voicePitch: 1
   typingSpeed: 0.03
   autoProgressDelay: 0.1
-  lines: []
+  lines:
+  - line: Seventy-one years in this village, and I never once had to lock my door.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Now I put a chair against it. Doesn't help, but my hands need something
+      to do.
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []

@@ -17,4 +17,13 @@ MonoBehaviour:
   voicePitch: 1
   typingSpeed: 0.03
   autoProgressDelay: 0.1
-  lines: []
+  lines:
+  - line: 'It''s a gift. '
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: People never believe you when you tell them you are not yet 25. This drawing
+      of you makes you understand why. You look tired.
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []
