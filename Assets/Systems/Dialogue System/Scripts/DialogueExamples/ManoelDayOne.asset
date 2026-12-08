@@ -17,4 +17,112 @@ MonoBehaviour:
   voicePitch: 1
   typingSpeed: 0.03
   autoProgressDelay: 0.1
-  lines: []
+  lines:
+  - line: Severino, hello. Have you got a minute?
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: Of course, Manoel. What's on your mind?
+      destination: 1
+  - line: "It\u2019s Francisca, Father. Nobody\u2019s seen her in four days. Half
+      the village says the monster got her. I\u2019m not sure I believe that..."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: I think she left. Ran away or something.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: Left? Did she say something to you? Was she alright?
+      destination: 3
+  - line: "Good lord, Father, calm down. No, she didn\u2019t say anything. She didn't
+      have to."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "You see I\u2026"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Couple months ago, I asked her mother if she\u2019d let me court her.
+      We\u2019d known each other since we were kids, and our families are very close,
+      so it made sense!"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "So I tried proposing. Three times. Each time she\u2019d refuse with a
+      different reason."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "Her mother needed her, the timing was bad, maybe next month\u2026"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "A woman of twenty-three, living in her mother's house, in a town where
+      marriage\u2019s all anyone expects of her? She doesn't say no that many times
+      unless there's someone else."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: You proposed..?
+      destination: 9
+  - line: Is that an issue?
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: "Oh. No, of course not. Well, even if they were excuses, I\u2019m sure
+        she had her reasons, Manoel."
+      destination: 10
+  - line: Maybe, but I've seen her, man. She'd walk out of this church with her whole
+      face lit up, and I never knew what for. I told myself it was the Lord or something.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "[His gaze on you sharpens.] Now I'm not so sure\u2026"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: What are you saying?
+      destination: 12
+  - line: I'm saying a man who's been turned down a few times starts paying attention.
+      He notices who she looks for when she walks in. Who she stays behind for, after
+      Mass.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: He notices who looks back.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: ..Manoel.
+      destination: 14
+  - line: I'm not accusing anyone. I'm saying I have eyes.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "I\u2019m worried about her, that\u2019s all."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: As am I. I wish I could be of more help.
+      destination: 16
+  - line: '[He smiles sadly.] Of course you do.'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Well. If you hear anything, will you tell me?
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: If I hear something I'm able to share, I will.
+      destination: 18
+  - line: You look tired this morning, Father. Same as she looked, the last time
+      I saw her. Funny, that.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Thanks for hearing me out. Have a good day.
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []

@@ -29,7 +29,7 @@ MonoBehaviour:
     playerChoices:
     - text: I'm sorry, Cicero. I had trouble sleeping.
       destination: 2
-  - line: I noticed. You're not usually the man who needs to be shaken awake, Bill.
+  - line: I noticed. You're not usually someone who needs to be shaken awake, boy.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []

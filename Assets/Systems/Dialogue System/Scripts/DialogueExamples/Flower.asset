@@ -17,4 +17,12 @@ MonoBehaviour:
   voicePitch: 1
   typingSpeed: 0.03
   autoProgressDelay: 0.1
-  lines: []
+  lines:
+  - line: A flower. You hadn't meant to keep in here.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: 'It''s starting to wilt. '
+    autoProgress: 0
+    endDialogue: 1
+    playerChoices: []

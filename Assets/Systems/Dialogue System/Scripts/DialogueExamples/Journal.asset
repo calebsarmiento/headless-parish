@@ -17,4 +17,47 @@ MonoBehaviour:
   voicePitch: 1
   typingSpeed: 0.03
   autoProgressDelay: 0.1
-  lines: []
+  lines:
+  - line: This book is an old journal passed down from priest to priest.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "You flip through its pages and glance at what\u2019s written inside. Blessings.
+      Holy symbols. Angels. None of that catches your attention. Until you stumble
+      upon a page labeled \u201CCurses.\u201D"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: 'You skim through the different handwritings, looking for a familiar name.
+      Raimundo. Indeed, he has written a passage in this section. It reads:'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "\u201CA fellow priest has brought darkness upon this parish."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "For the past week we\u2019ve been able to hear her, galloping around at
+      night. A poor woman cursed, turned into an ugly thing to behold."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Some blame her for it, but it was he who had taken a vow. Not her.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Never before have I witnessed such a tragedy, but that is why there are
+      protocols in place to deal with these things.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "All will be fine, most likely, but I am done with this place. I will aid
+      in the liberation of the sinner\u2019s soul for God teaches us to be piteous,
+      and that will be it. I will be moved promptly to a parish further North."
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: "God save us from the mule.\u201D"
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
