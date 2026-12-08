@@ -18,80 +18,88 @@ MonoBehaviour:
   typingSpeed: 0.03
   autoProgressDelay: 0.1
   lines:
-  - line: "...pray for us sinners, now and at the hour of our death, ame\u2026 Oh,
-      Father. Hello."
-    autoProgress: 0
-    endDialogue: 0
-    playerChoices:
-    - text: "Socorro, hello. You\u2019re not usually around at this hour. Is something
-        the matter?"
-      destination: 1
-  - line: "It\u2019s Francisca, Father. I haven\u2019t seen her since yesterday evening.
-      Her bed wasn\u2019t slept in. She wasn\u2019t at the table with her brothers
-      and sisters, and you know she never misses that."
+  - line: "...pray for us sinners, now and at the hour of our death, ame\u2013"
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: She told me she was coming here last night. She said it was just to help
-      with the church, but she had that look, like she was keeping something from
-      me.
+  - line: Oh, Father. Forgive me, I didn't hear you come up.
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: Did she say anything else..? About where she was going afterward? Or
-        who she might see?
-      destination: 3
-  - line: No, Father. Nothing.
+    - text: Dona Socorro, hello. Any news about Francisca?
+      destination: 2
+  - line: '[You look into her eyes, red and tired.]'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Nothing, Father. Four days and not a word.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: Last time I saw her she told me she was coming here. Said it was just to
+      help with the church, but she had that look, like she was keeping something
+      from me.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices:
+    - text: Did she say anything else? About where she was going afterward?
+      destination: 5
+  - line: No...
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: She's twenty-three, but she lives under my roof until she marries, so I've
+      always known where she was. Until now.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
   - line: "She\u2019s been in and out of this church so much these past couple of
-      years, I never thought to ask. Flowers, candles, novenas. I used to have to
-      drag that girl to Mass, and now I can\u2019t keep her away."
+      years, so I didn\u2019t bother asking. Flowers, candles, novenas. I used to
+      have to drag that girl to Mass, and now I can\u2019t keep her away."
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: Have you seen her? Oh, Father, do you know where my daughter went?
+  - line: Did she really tell you nothing, Father?
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: I saw her at evening prayers, Dona Socorro. She left before dark. I thought
-        she was... going home.
-      destination: 6
-  - line: "Before dark? Then she should\u2019ve been home by supper. Lord, where
-      is she?"
+    - text: "I saw her at evening prayers, but that was it. She uhh\u2026 She left
+        before dark. Said she was going home."
+      destination: 9
+  - line: Before dark? Then she should've been home by supper. Oh, Lord, where is
+      she?
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "Everyone in town\u2019s locking their doors and counting their animals,
-      and my girl\u2019s out there somewhere. People will talk, Father. They always
-      do."
+  - line: And now that thing out there at night. Everyone's locking their doors and
+      counting their animals, and my daughter's out there somewhere.
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: A woman her age, gone for days. People will talk, Father. They always do.
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: Have you told anyone else? Her sisters, her brothers?
-      destination: 8
-  - line: Only Aurora, and that was by accident.
+    - text: Have you spoken to anyone else about this?
+      destination: 12
+  - line: Only family. The boys are out searching, but they don't tell me much.
     autoProgress: 0
     endDialogue: 0
     playerChoices: []
-  - line: "She woke me at dawn, screaming that Francisca hadn\u2019t done her chores
-      and was leaving everything to her. Furious, that one. I didn\u2019t have the
-      heart to tell her what I was afraid of."
-    autoProgress: 0
-    endDialogue: 0
-    playerChoices: []
-  - line: "Aurora says her sister\u2019s been sneaking around lately. Disappearing
-      for hours and coming home with her head somewhere else. I told her to hush.
-      Francisca\u2019s a good girl."
+  - line: Aurora says her sister had been sneaking around lately. Disappearing for
+      hours and coming home with her head somewhere else. I told her to hush. Francisca
+      is a good woman.
     autoProgress: 0
     endDialogue: 0
     playerChoices:
-    - text: "Yes. She\u2019s a grown woman, and sensible, too. I\u2019m sure there\u2019s
-        an explanation. I\u2019ll keep an eye out, I promise. Stay here for as long
-        as you need."
-      destination: 11
-  - line: Thank you, Father. She did always say you were a good man...
+    - text: "Yes, she is\u2026 I'm sure there's an explanation. I'll keep an eye
+        out, I promise. Please, stay here as long as you need."
+      destination: 14
+  - line: '[She reaches for your hand. Squeezes it between hers.] Thank you, Father.'
+    autoProgress: 0
+    endDialogue: 0
+    playerChoices: []
+  - line: She always said you were a good man. I'm glad she has you to pray for her.
     autoProgress: 0
     endDialogue: 1
     playerChoices: []
